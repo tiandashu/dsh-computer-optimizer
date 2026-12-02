@@ -1,0 +1,4 @@
+- insert:
+    - id: computer-optimizer
+      name: 'dsh-computer-optimizer'
+      config: {}

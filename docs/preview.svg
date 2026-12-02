@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" fill="none">
+  <defs>
+    <linearGradient id="coCard" x1="40" y1="40" x2="600" y2="270" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2fbfa0" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#14745f" stop-opacity=".04"/>
+    </linearGradient>
+    <linearGradient id="coShieldBig" x1="470" y1="90" x2="560" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2fbfa0"/>
+      <stop offset="1" stop-color="#14745f"/>
+    </linearGradient>
+    <linearGradient id="coArc" x1="120" y1="190" x2="300" y2="190" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2fbfa0"/>
+      <stop offset="1" stop-color="#7fe3c6"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="40" y="36" width="560" height="228" rx="18" fill="url(#coCard)" stroke="#7a8a90" stroke-opacity=".28"/>
+
+  <!-- gauge -->
+  <circle cx="168" cy="150" r="62" stroke="#8a9aa0" stroke-opacity=".3" stroke-width="10"/>
+  <path d="M122 181a62 62 0 0 1 92-74" stroke="url(#coArc)" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="168" cy="150" r="7" fill="#2fbfa0"/>
+  <path d="M168 150 196 116" stroke="#2fbfa0" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- cache rows -->
+  <rect x="262" y="86" width="196" height="16" rx="8" fill="#8a9aa0" fill-opacity=".22"/>
+  <rect x="262" y="86" width="142" height="16" rx="8" fill="#2fbfa0" fill-opacity=".7"/>
+  <rect x="262" y="116" width="196" height="16" rx="8" fill="#8a9aa0" fill-opacity=".22"/>
+  <rect x="262" y="116" width="96" height="16" rx="8" fill="#2fbfa0" fill-opacity=".55"/>
+  <rect x="262" y="146" width="196" height="16" rx="8" fill="#8a9aa0" fill-opacity=".22"/>
+  <rect x="262" y="146" width="164" height="16" rx="8" fill="#2fbfa0" fill-opacity=".4"/>
+
+  <path d="M262 190h196" stroke="#8a9aa0" stroke-opacity=".3" stroke-width="2" stroke-linecap="round"/>
+  <rect x="262" y="204" width="88" height="28" rx="9" fill="#2fbfa0" fill-opacity=".85"/>
+  <rect x="360" y="204" width="98" height="28" rx="9" fill="#8a9aa0" fill-opacity=".18"/>
+
+  <!-- shield -->
+  <path d="M512 78 584 108v42c0 33-22 56-51 65-30-9-52-32-52-65v-42l51-30Z" fill="url(#coShieldBig)"/>
+  <path d="M491 146.5 507 162l30-31" stroke="#eafff7" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- sparkles -->
+  <path d="M96 78l3.4 8.6L108 90l-8.6 3.4L96 102l-3.4-8.6L84 90l8.6-3.4z" fill="#2fbfa0" fill-opacity=".7"/>
+  <path d="M606 214l2.6 6.6 6.6 2.6-6.6 2.6-2.6 6.6-2.6-6.6-6.6-2.6 6.6-2.6z" fill="#2fbfa0" fill-opacity=".45"/>
+</svg>

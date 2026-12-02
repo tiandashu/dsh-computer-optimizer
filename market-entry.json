@@ -1,0 +1,15 @@
+{
+  "name": "dsh-computer-optimizer",
+  "title": "电脑优化大师",
+  "repo": "https://github.com/tiandashu/dsh-computer-optimizer",
+  "releaseAsset": "dsh-computer-optimizer-1.0.0.tgz",
+  "description": "Windows 清理、启动项、体检、进程/网络、性能评测、BIOS 诊断与 AI 星云优化。",
+  "categories": ["system", "utilities", "windows"],
+  "keywords": ["dsh-plugin", "windows", "optimizer", "cleaner", "bios"],
+  "screenshots": [
+    "docs/screenshots/电脑优化大师-新界面-概览.png",
+    "docs/screenshots/电脑优化大师-新界面-清理.png",
+    "docs/screenshots/电脑优化大师-新界面-AI扫描.png"
+  ]
+}
+
